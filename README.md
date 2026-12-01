@@ -6,11 +6,7 @@
 
 \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1d4ed8,100:38bdf8&height=200&section=header&text=Yassa%20Shenouda&fontSize=45&fontColor=ffffff&fontAlignY=38&desc=DevOps%20Engineer%20%7C%20Software%20Developer&descAlignY=58&descSize=17](https://capsule-render.vercel.app/api?type=waving\&color=0:0f172a,50:1d4ed8,100:38bdf8\&height=200\&section=header\&text=Yassa%20Shenouda\&fontSize=45\&fontColor=ffffff\&fontAlignY=38\&desc=DevOps%20Engineer%20%7C%20Software%20Developer\&descAlignY=58\&descSize=17)" width="100%" />
 
-
-
 \<br/>
-
-
 
 \</div>
 
@@ -34,27 +30,19 @@ I'm a passionate Software Developer focused on **Backend Development, DevOps, an
 
 ### 💻 Programming & Backend
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=java,spring,hibernate,maven,angular,typescript](https://skillicons.dev/icons?i=java,spring,hibernate,maven,angular,typescript)" />
-\</p>
+\<p> \<img src="[https://skillicons.dev/icons?i=java,spring,hibernate,maven,angular,typescript](https://skillicons.dev/icons?i=java,spring,hibernate,maven,angular,typescript)" /> \</p>
 
 ### ☁️ Cloud & DevOps
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=aws,docker,terraform,ansible,jenkins,linux,bash,git,github](https://skillicons.dev/icons?i=aws,docker,terraform,ansible,jenkins,linux,bash,git,github)" />
-\</p>
+\<p> \<img src="[https://skillicons.dev/icons?i=aws,docker,terraform,ansible,jenkins,linux,bash,git,github](https://skillicons.dev/icons?i=aws,docker,terraform,ansible,jenkins,linux,bash,git,github)" /> \</p>
 
 ### 🗄️ Databases & Messaging
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=postgres,redis,rabbitmq](https://skillicons.dev/icons?i=postgres,redis,rabbitmq)" />
-\</p>
+\<p> \<img src="[https://skillicons.dev/icons?i=postgres,redis,rabbitmq](https://skillicons.dev/icons?i=postgres,redis,rabbitmq)" /> \</p>
 
 ### 📊 Monitoring & Observability
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=prometheus,grafana,elasticsearch](https://skillicons.dev/icons?i=prometheus,grafana,elasticsearch)" />
-\</p>
+\<p> \<img src="[https://skillicons.dev/icons?i=prometheus,grafana,elasticsearch](https://skillicons.dev/icons?i=prometheus,grafana,elasticsearch)" /> \</p>
 
 ---
 
@@ -62,13 +50,13 @@ I'm a passionate Software Developer focused on **Backend Development, DevOps, an
 
 \<div align="center">
 
-\<img height="180" src="[https://github-readme-stats.vercel.app/api?username=Dec-Yassa-Shenouda&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=Dec-Yassa-Shenouda\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)" />
+\<img height="180" src="[https://github-readme-stats.vercel.app/api?username=Dev-Yassa-Shenouda&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=Dev-Yassa-Shenouda\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)" />
 
-\<img height="180" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Dec-Yassa-Shenouda&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Dec-Yassa-Shenouda\&layout=compact\&theme=tokyonight\&hide_border=true)" />
+\<img height="180" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Dev-Yassa-Shenouda&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Dev-Yassa-Shenouda\&layout=compact\&theme=tokyonight\&hide_border=true)" />
 
 \<br/>
 
-\<img src="[https://streak-stats.demolab.com?user=Dec-Yassa-Shenouda&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Dec-Yassa-Shenouda\&theme=tokyonight\&hide_border=true)" width="70%" />
+\<img src="[https://streak-stats.demolab.com?user=Dev-Yassa-Shenouda&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Dev-Yassa-Shenouda\&theme=tokyonight\&hide_border=true)" width="70%" />
 
 \</div>
 
@@ -78,7 +66,7 @@ I'm a passionate Software Developer focused on **Backend Development, DevOps, an
 
 \<div align="center">
 
-\<img src="[https://raw.githubusercontent.com/Dec-Yassa-Shenouda/Dec-Yassa-Shenouda/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/Dec-Yassa-Shenouda/Dec-Yassa-Shenouda/output/github-contribution-grid-snake-dark.svg)" alt="GitHub Contribution Snake" width="100%" />
+\<img src="[https://raw.githubusercontent.com/Dev-Yassa-Shenouda/Dev-Yassa-Shenouda/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/Dev-Yassa-Shenouda/Dev-Yassa-Shenouda/output/github-contribution-grid-snake-dark.svg)" alt="GitHub Contribution Snake" width="100%" />
 
 \</div>
 
@@ -88,13 +76,13 @@ I'm a passionate Software Developer focused on **Backend Development, DevOps, an
 
 \<div align="center">
 
-\<a href="[https://github.com/Dec-Yassa-Shenouda](https://github.com/Dec-Yassa-Shenouda)"> \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" /> \</a>
-
-\<!-- Add your LinkedIn URL here when available -->
+\<a href="[https://github.com/Dev-Yassa-Shenouda](https://github.com/Dev-Yassa-Shenouda)">
+\<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
+\</a>
 
 \<br/>\<br/>
 
-\<img src="[https://komarev.com/ghpvc/?username=Dec-Yassa-Shenouda&style=for-the-badge&color=blue](https://komarev.com/ghpvc/?username=Dec-Yassa-Shenouda\&style=for-the-badge\&color=blue)" alt="Profile Views" />
+\<img src="[https://komarev.com/ghpvc/?username=Dev-Yassa-Shenouda&style=for-the-badge&color=blue](https://komarev.com/ghpvc/?username=Dev-Yassa-Shenouda\&style=for-the-badge\&color=blue)" alt="Profile Views" />
 
 ### 💙 Thanks for visiting my profile!
 
